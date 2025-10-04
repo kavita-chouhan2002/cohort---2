@@ -1,0 +1,48 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Pacifico', cursive;
+}
+
+.hero-section {
+    height: 100vh;
+    background: url(https://lh3.googleusercontent.com/gps-cs-s/AC9h4nrIB2qba2CsVVJcSxAZ2QNi6CIfxqelxHsLojV0glNbH21J0zCkvyGAuLKGB81brHjj-4bT3SdsClc5fsdACzekZ11QSVNFz9rwqpCmAFgx5GFiHYqI8Iwo9ZYIEiQd20ydFW3v=s680-w680-h510-rw);
+    display: flex;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    
+    
+    text-align: center;
+}
+
+h1 {
+    
+    font-size: 3.5rem;
+    margin-bottom: 20px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+}
+
+.cta-button {
+    text-decoration: none;
+    background-color: #ff5722;
+    color: #fff;
+    padding: 12px 24px;
+    border-radius: 50px;
+    font-size: 1rem;
+    font-weight: bold;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.cta-button:hover {
+    background-color: #e64a19;
+    transform: scale(1.05);
+}

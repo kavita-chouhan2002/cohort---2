@@ -1,0 +1,110 @@
+body {
+    font-family: sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: white;
+    color: #333;
+}
+
+.navbar {
+    display: flex;
+    justify-content: flex-end;
+    padding: 20px 50px;
+    position: absolute;
+    top: 0;
+    right: 0;
+}
+
+.navbar a {
+    text-decoration: none;
+    color: black;
+    margin-left: 30px;
+    font-size: 1.1em;
+    text-align: center;
+}
+
+.container {
+    padding: 50px;
+}
+
+.main-title {
+    font-size: 10vw; 
+    font-weight: 700;
+    margin: 100px 0 50px 0;
+    line-height: 1;
+    text-align: center;
+    background-color: red;
+}
+
+.main-grid {
+    display: grid;
+    grid-template-columns: 1fr 2fr 1.5fr; /* columns for text, images, and profile */
+    gap: 20px;
+    text-align: center;
+    
+}
+
+.product-details {
+    padding-top: 50px; /* text को थोड़ा नीचे लाने के लिए */
+}
+
+.image-stack {
+    display: grid;
+    grid-template-areas: "small-top large" "small-bottom large";
+    gap: 15px;
+}
+
+.img-large {
+    grid-area: large;
+    width: 100%;
+    z-index: 2;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.img-small-top {
+    grid-area: small-top;
+    width: 100%;
+    align-self: end; /* ऊपर की ओर align करेगा */
+    margin-bottom: -150px; /* ओवरलैप करने के लिए */
+    z-index: 1;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.img-small-bottom {
+    grid-area: small-bottom;
+    width: 100%;
+    align-self: start; /* नीचे की ओर align करेगा */
+    margin-top: -150px; /* ओवरलैप करने के लिए */
+    z-index: 1;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.right-column {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.img-medium {
+    width: 100%;
+    margin-top: -50px; /* ऊपर खिसकाने के लिए */
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.profile-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 50px;
+}
+
+.profile-img {
+    width: 100px;
+    border-radius: 50%;
+}
+
+.new-collection {
+    font-size: 2em;
+    font-weight: 500;
+    margin-top: 100px;
+}
